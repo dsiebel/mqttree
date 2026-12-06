@@ -72,6 +72,7 @@ async function capture(browser, { name, viewport, scheme, mobile }) {
   await page.locator('.node[data-path="home"] > .row').click();
   await page.waitForTimeout(200);
   await page.locator('.node[data-path="home/kitchen"] > .row').click();
+  await page.locator('#toggle-history').click();
   await page.waitForTimeout(700);
   await page.screenshot({ path: path.join(outDir, `${name}.png`) });
   await context.close();

@@ -10,7 +10,20 @@
 </head>
 <body>
   <header class="topbar">
-    <span class="brand">mqttree</span>
+    <span class="brand">
+      <svg viewBox="0 0 64 64" width="16" height="16" aria-hidden="true" focusable="false">
+        <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round">
+          <path d="M14 18v28M14 32h18M32 32V18M32 32v18"/>
+        </g>
+        <g fill="currentColor">
+          <circle cx="14" cy="18" r="6"/>
+          <circle cx="14" cy="46" r="6"/>
+          <circle cx="50" cy="18" r="6"/>
+          <circle cx="50" cy="46" r="6"/>
+        </g>
+      </svg>
+      mqttree
+    </span>
     <select id="connection-select" aria-label="Active connection"></select>
     <span id="status-dot" class="dot" title="disconnected"></span>
     <button id="toggle-connection" class="btn" type="button">Connect</button>
