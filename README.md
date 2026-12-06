@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/logo.svg" alt="mqttree logo" width="360">
+</p>
+
 # mqttree
 
 Self-hosted MQTT topic browser: subscribe to a broker, keep the topic tree and
